@@ -1,3 +1,5 @@
+# ⚠️ This repo is deprecated and is out of use. Please use the new Amonmod-gui repository. ⚠️
+
 scratch-gui modified for use in [TurboWarp](https://turbowarp.org/) then modified for use in [PenguinMod](https://studio.penguinmod.com) 😀
 
 ## Setup
